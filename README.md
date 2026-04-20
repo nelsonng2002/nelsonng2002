@@ -1,21 +1,97 @@
-<h1 align="center">Hi 👋, I'm Nelson</h1>
-<h3 align="center">A GCP DevOps Engineer @ HSBC</h3>
+# Hi, I'm Nelson 👋
 
-- 🔭 I’m currently working on **Pomodorokan**, a productivity web application that combines Pomodoro and Kanban - powered by Next.js: https://pomodorokan.com 
+**Cloud Platform Engineer @ HSBC**
 
+I enjoy building infrastructure, AI automations, and data-driven applications that solve real problems. Currently, I am deep in the rabbit hole of Claude Code, Antigravity and Codex - seeing what I can do with AI tools such as building automated workflows for my applications, agent skills, context management, utilising MCP servers and so much more.
 
-- 📫 How to reach me **ngnelson8@gmail.com**
+---
 
-- 🌱 I’m currently learning **ML**
+# 🚀 What I'm Working On Right Now
 
-- 💬 Ask me about **Python, Google Cloud, DevOps, CI/CD tools**
+### 🧠 Jane 
 
-- 📝 I write articles on **https://medium.com/@nelson-ng**
+Building a mobile app designed to help people who stutter build their confidence and improve communication mindset.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+**Current features in development:**
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://hive.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+* Conversation preparation workflows
+* Daily speaking challenges
+* Confidence cues before situations
+* Streak tracking & habit reinforcement
+* Mindset reframing features
 
+**Tech stack:**
+
+React Native · Firebase · TypeScript
+
+Goal: ship an MVP and launch publicly.
+
+---
+
+### 🎸 Riffspace
+
+A music studio booking management SaaS for music studios to better manage their bookings and operations.
+
+**Core Features**
+
+* Smart Booking Management
+* Automatic Booking Workflows
+* Stripe and Resend Integration
+* Embeddable Booking Widget
+* Advanced Analytics
+* Studio Operations and Management
+* Staff and Equipment Management
+* Platform IAM Staff Permissions
+
+Goal: launch publicly and obtain my first client.
+
+---
+
+# 🧑‍💻 Current Role
+
+### Cloud Platform Engineer @ HSBC (2025–Present)
+
+Working on the **HSBC Kinetic GCP Platform** supporting production infrastructure for core business banking workloads on Google Kubernetes Engine.
+
+# 🏅 Certifications
+
+* Google Cloud **Professional Cloud Architect** (2024)
+* Google Cloud **Professional Cloud DevOps Engineer** (2025)
+
+---
+
+# 🛠 Tech Stack
+
+### Cloud & Platform Engineering
+
+Google Cloud · Kubernetes · Terraform · Cloud Build · Cloud Run · BigQuery · CloudSQL · Datadog · Airflow
+
+### Languages
+
+Python · Golang · SQL · Bash · Groovy · TypeScript
+
+### DevOps & Tooling
+
+Jenkins · Git · Nexus · Jira · Confluence · ServiceNow
+
+### AI‑Assisted Engineering
+
+Claude Code · Codex · Antigravity
+
+### App Development
+
+React Native · Firebase
+
+---
+
+# 📈 Current Direction
+
+I’m especially interested in roles where infrastructure meets product engineering:
+
+* Platform Engineering
+* DevTools
+* Applied AI systems
+* Data platforms
+* Developer experience tooling
+
+---
