@@ -1,8 +1,8 @@
-# Hi, I'm Nelson 👋
+# Hi, I'm Nelson !
 
 **Cloud Platform Engineer @ HSBC**
 
-I enjoy building infrastructure, AI automations, and data-driven applications that solve real problems. Currently, I am deep in the rabbit hole of Claude Code, Antigravity and Codex - seeing what I can do with AI tools such as building automated workflows for my applications, agent skills, context management, utilising MCP servers and so much more.
+At work, I build and maintain cloud infrastructure, automations, CI/CD pipelines for critical banking applications. Outside of work, I build mobile and web applications using AI coding and create content documenting my developer journey.
 
 ---
 
@@ -10,40 +10,27 @@ I enjoy building infrastructure, AI automations, and data-driven applications th
 
 ### 🧠 Jane 
 
-Building a mobile app designed to help people who stutter build their confidence and improve communication mindset.
-
-**Current features in development:**
-
-* Conversation preparation workflows
-* Daily speaking challenges
-* Confidence cues before situations
-* Streak tracking & habit reinforcement
-* Mindset reframing features
+I released a mobile app designed to help people who stutter build their confidence and improve their mindset on their stutter. This is a personal project of mine and the first of many mobile apps I will be developing.
 
 **Tech stack:**
 
 React Native · Firebase · TypeScript
 
-Goal: ship an MVP and launch publicly.
+Goal: 84/1000 Users
+
+---
+
+### 💬 Open-sourced Manychat
+
+I built an automation tool for content creators to automatically reply to comments and send DMs to people. I shared this on my social media pages and made the repository open-source.
 
 ---
 
 ### 🎸 Riffspace
 
-A music studio booking management SaaS for music studios to better manage their bookings and operations.
+I've been working on a a music studio booking management SaaS for music studios to better manage their bookings and operations.
 
-**Core Features**
-
-* Smart Booking Management
-* Automatic Booking Workflows
-* Stripe and Resend Integration
-* Embeddable Booking Widget
-* Advanced Analytics
-* Studio Operations and Management
-* Staff and Equipment Management
-* Platform IAM Staff Permissions
-
-Goal: launch publicly and obtain my first client.
+Goal: Launch publicly and obtain my first client.
 
 ---
 
@@ -51,7 +38,9 @@ Goal: launch publicly and obtain my first client.
 
 ### Cloud Platform Engineer @ HSBC (2025–Present)
 
-Working on the **HSBC Kinetic GCP Platform** supporting production infrastructure for core business banking workloads on Google Kubernetes Engine.
+# 🧑‍💻 Past Role(s)
+
+### Cloud DevOps Engineer @ HSBC (2023–2025)
 
 # 🏅 Certifications
 
@@ -64,7 +53,7 @@ Working on the **HSBC Kinetic GCP Platform** supporting production infrastructur
 
 ### Cloud & Platform Engineering
 
-Google Cloud · Kubernetes · Terraform · Cloud Build · Cloud Run · BigQuery · CloudSQL · Datadog · Airflow
+Google Cloud · Kubernetes · Terraform · Datadog
 
 ### Languages
 
@@ -72,26 +61,14 @@ Python · Golang · SQL · Bash · Groovy · TypeScript
 
 ### DevOps & Tooling
 
-Jenkins · Git · Nexus · Jira · Confluence · ServiceNow
+Jenkins · Git · Cloud Build
 
-### AI‑Assisted Engineering
+### AI‑Coding
 
-Claude Code · Codex · Antigravity
+Claude Code · Codex · Warp · Superset
 
 ### App Development
 
-React Native · Firebase
-
----
-
-# 📈 Current Direction
-
-I’m especially interested in roles where infrastructure meets product engineering:
-
-* Platform Engineering
-* DevTools
-* Applied AI systems
-* Data platforms
-* Developer experience tooling
+React Native · Firebase · Supabase
 
 ---
